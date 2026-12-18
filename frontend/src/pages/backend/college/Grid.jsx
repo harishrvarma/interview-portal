@@ -1,0 +1,112 @@
+import { useEffect } from "react";
+import { useCollege } from "@/hooks/backend/college/useCollege";
+import { EntityConfigProvider, useEntityConfig } from "@/context/EntityConfigContext";
+import { useFlash } from "@/context/FlashContext";
+import Grid from "@/components/backend/core/grid/Grid";
+import Spinner from "@/components/backend/core/Spinner";
+import CollegeForm from "@/components/backend/college/Form.jsx";
+import { encryptValue } from "@/utils/crypto";
+
+function renderCell(columnCode, row) {
+  switch (columnCode) {
+    case "is_active":
+      return row.is_active === 1 ? "Active" : "Inactive";
+    case "has_boys_hostel":
+    case "has_girls_hostel":
+    case "has_mess":
+    case "has_transportation":
+      return row[columnCode] === 1 ? "Yes" : "No";
+    default:
+      return row[columnCode] ?? "—";
+  }
+}
+
+function CollegeGridInner() {
+  const { config, defaultColumns, defaultSort, visibleColumns, setVisibleColumns, massactions, entityName } = useEntityConfig();
+  const { showFlash } = useFlash();
+
+  const col = useCollege({
+    defaultSortBy: defaultSort?.field || "college_id",
+    defaultSortDir: defaultSort?.direction || "DESC"
+  });
+
+  useEffect(() => {
+    col.fetchInitialData();
+  }, []);
+
+  const allColumns = config?.columns || [];
+
+  return (
+    <Grid
+      title={entityName || "Colleges"}
+      actionLabel="+ Add College"
+      fetchUrl={col.baseUrl}
+      showSpinner={col.showSpinner}
+
+      rows={col.collection?.data || []}
+      allColumns={allColumns}
+      visibleColumns={visibleColumns}
+      defaultColumns={defaultColumns}
+      massactions={massactions}
+      setVisibleColumns={setVisibleColumns}
+
+      orderBy={col.orderBy}
+      sortOrder={col.sortOrder}
+      onSort={col.handleSort}
+
+      currentPage={col.currentPage}
+      totalPages={col.totalPages}
+      totalRecords={col.totalRecords}
+      itemsPerPage={col.itemsPerPage}
+      onPageChange={col.handlePageChange}
+      onLimitChange={col.handleLimitChange}
+
+      loading={col.loading}
+      tableLoading={col.tableLoading}
+
+      filterValues={col.filterValues}
+      filterOpen={col.filterOpen}
+      filterActive={col.filterActive}
+      setFilterOpen={col.setFilterOpen}
+      onSearch={col.handleSearch}
+      onReset={col.handleReset}
+
+      onDeleteRow={(row) => col.handleDelete(row.college_id)}
+
+      renderCell={renderCell}
+
+      showDeleteModal={col.showDeleteModal}
+      deleteModalTitle="Delete College"
+      deleteModalMessage="Are you sure you want to delete this college? This action cannot be undone."
+      onConfirmDelete={col.handleConfirmDelete}
+      onCancelDelete={col.handleCancelDelete}
+
+      onMassActionSuccess={() => {
+        col.fetchInitialData();
+        showFlash("success", "Mass action applied successfully.");
+      }}
+      onMassActionError={(msg) => showFlash("error", msg)}
+
+      // Slide-over Form Configurations
+      FormComponent={CollegeForm}
+      showFormInLayer={true}
+      getRecordId={(row) => encryptValue(String(row.college_id))}
+      onFormSaveSuccess={col.fetchInitialData}
+      layerWidthClass="max-w-xl"
+    />
+  );
+}
+
+function CollegeGridLoader() {
+  const { loading: configLoading } = useEntityConfig();
+  if (configLoading) return <Spinner />;
+  return <CollegeGridInner />;
+}
+
+export default function CollegeGrid() {
+  return (
+    <EntityConfigProvider entityCode="college">
+      <CollegeGridLoader />
+    </EntityConfigProvider>
+  );
+}

@@ -1,0 +1,3 @@
+backend/public/logs/
+backend/public/candidate/
+backend/src/helpers/migration.js

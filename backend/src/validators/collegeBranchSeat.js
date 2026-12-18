@@ -1,0 +1,51 @@
+const Joi = require('joi');
+
+const createCollegeBranchSeatSchema = Joi.object({
+    college_id:                    Joi.number().integer().required(),
+    branch_id:                     Joi.number().integer().required(),
+    is_aicte_approved:             Joi.number().integer().valid(0, 1).optional(),
+    intake_2026_27:                Joi.number().integer().min(0).optional(),
+    management_seats_gujcet:       Joi.number().integer().min(0).optional(),
+    management_seats_jee:          Joi.number().integer().min(0).optional(),
+    management_seats_nri:          Joi.number().integer().min(0).optional(),
+    gujcet_tfws:                   Joi.number().integer().min(0).optional(),
+    government_seats_gujcet_total: Joi.number().integer().min(0).optional(),
+    govt_bifurcation_sc:           Joi.number().integer().min(0).optional(),
+    govt_bifurcation_sc_ph:        Joi.number().integer().min(0).optional(),
+    govt_bifurcation_ews:          Joi.number().integer().min(0).optional(),
+    govt_bifurcation_ews_ph:       Joi.number().integer().min(0).optional(),
+    govt_bifurcation_st:           Joi.number().integer().min(0).optional(),
+    govt_bifurcation_st_ph:        Joi.number().integer().min(0).optional(),
+    govt_bifurcation_sebc:         Joi.number().integer().min(0).optional(),
+    govt_bifurcation_sebc_ph:      Joi.number().integer().min(0).optional(),
+    govt_bifurcation_ds:           Joi.number().integer().min(0).optional(),
+    govt_bifurcation_open:         Joi.number().integer().min(0).optional(),
+    govt_bifurcation_open_ph:      Joi.number().integer().min(0).optional(),
+    nba_validity_date:             Joi.date().iso().allow(null).optional(),
+});
+
+const updateCollegeBranchSeatSchema = Joi.object({
+    college_id:                    Joi.number().integer().optional(),
+    branch_id:                     Joi.number().integer().optional(),
+    is_aicte_approved:             Joi.number().integer().valid(0, 1).optional(),
+    intake_2026_27:                Joi.number().integer().min(0).optional(),
+    management_seats_gujcet:       Joi.number().integer().min(0).optional(),
+    management_seats_jee:          Joi.number().integer().min(0).optional(),
+    management_seats_nri:          Joi.number().integer().min(0).optional(),
+    gujcet_tfws:                   Joi.number().integer().min(0).optional(),
+    government_seats_gujcet_total: Joi.number().integer().min(0).optional(),
+    govt_bifurcation_sc:           Joi.number().integer().min(0).optional(),
+    govt_bifurcation_sc_ph:        Joi.number().integer().min(0).optional(),
+    govt_bifurcation_ews:          Joi.number().integer().min(0).optional(),
+    govt_bifurcation_ews_ph:       Joi.number().integer().min(0).optional(),
+    govt_bifurcation_st:           Joi.number().integer().min(0).optional(),
+    govt_bifurcation_st_ph:        Joi.number().integer().min(0).optional(),
+    govt_bifurcation_sebc:         Joi.number().integer().min(0).optional(),
+    govt_bifurcation_sebc_ph:      Joi.number().integer().min(0).optional(),
+    govt_bifurcation_ds:           Joi.number().integer().min(0).optional(),
+    govt_bifurcation_open:         Joi.number().integer().min(0).optional(),
+    govt_bifurcation_open_ph:      Joi.number().integer().min(0).optional(),
+    nba_validity_date:             Joi.date().iso().allow(null).optional(),
+});
+
+module.exports = { createCollegeBranchSeatSchema, updateCollegeBranchSeatSchema };

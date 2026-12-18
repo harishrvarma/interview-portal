@@ -1,0 +1,895 @@
+Index,TYPE,CATEGORY 1,CATEGORY 2
+1,APIs & Microservices, API Development          ,Advanced API Design and Implementation
+2,APIs & Microservices, API Development          ,FAST API
+3,APIs & Microservices, API Development          ,Passthrough API
+4,APIs & Microservices, API Development          ,REST API
+5,APIs & Microservices, API Development          ,SOAP API
+6,APIs & Microservices, API Development          ,Web API
+7,APIs & Microservices, API Development          ,Windows API
+8,APIs & Microservices, API Management           ,API Orchestration
+9,APIs & Microservices, API Management           ,API Proxy
+10,APIs & Microservices, API Management           ,APIGEE
+11,APIs & Microservices, API Management           ,Apigee Hybrid
+12,APIs & Microservices, API Management           ,Apigee Hybrid Deployment
+13,APIs & Microservices, API Management           ,Apigee X
+14,APIs & Microservices, API Security             ,API Security Practices
+15,APIs & Microservices, API Security             ,API Security Principles
+16,APIs & Microservices, API Tools                ,Postman
+17,APIs & Microservices, API Tools                ,Swagger
+18,APIs & Microservices, Architecture & Design    ,Information Architecture
+19,APIs & Microservices, Architecture & Design    ,Microservices
+20,APIs & Microservices, Architecture & Design    ,Service-oriented architecture (SOA)
+21,APIs & Microservices, Architecture & Design    ,Software Architecture
+22,APIs & Microservices, Architecture & Design    ,Solution Architecture
+23,APIs & Microservices, Architecture & Design    ,Systems Architecture
+24,APIs & Microservices, Architecture Patterns    ,Model-View-Controller (MVC)
+25,APIs & Microservices, Architecture Patterns    ,MVP (Model-View-Presenter)
+26,APIs & Microservices, Architecture Patterns    ,MVVM (Model-View-ViewModel)
+27,APIs & Microservices, Automotive Software      ,In-Vehicle Infotainment (IVI) Systems
+28,APIs & Microservices, Business Analysis        ,Business Process Modeling
+29,APIs & Microservices, Cloud Architecture       ,Serverless Architecture
+30,APIs & Microservices, Embedded Systems         ,Microcontroller Architecture
+31,APIs & Microservices, Enterprise Architecture  ,TOGAF (The Open Group Architecture Framework)
+32,APIs & Microservices, Enterprise Architecture  ,Unified Architecture Framework (UAF)
+33,APIs & Microservices, Enterprise Architecture  ,Zachman Framework
+34,APIs & Microservices, Frontend Architecture    ,Micro Frontends
+35,APIs & Microservices, Industrial Automation    ,Ladder Logic
+36,APIs & Microservices, Industrial Automation    ,Programmable logic controller
+37,APIs & Microservices, Infrastructure           ,Infrastructure Management
+38,APIs & Microservices, Integration Technologies ,Enterprise Service Bus (ESB)
+39,APIs & Microservices, Mainframe Technologies   ,IBM Mainframe zOS
+40,APIs & Microservices, Messaging Systems        ,IBM MQ
+41,APIs & Microservices, Modeling & Design        ,Systems Modeling Language (SysML)
+42,APIs & Microservices, Modeling & Design        ,Unified Modeling Language (UML)
+43,APIs & Microservices, System Analysis          ,System Analysis
+44,APIs & Microservices, System Design            ,System Design
+111,Business & Management,Agile Methodologies,Kanban
+121,Business & Management,Agile Methodologies,Scaled Agile Framework (SAFe)
+122,Business & Management,Agile Methodologies,Scrum Master
+123,Business & Management,Agile Methodologies,Scrum Methodology
+106,Business & Management,Business Analysis,Business Analysis - IT
+108,Business & Management,Business Analysis,Cost-Benefit Analysis
+125,Business & Management,Business Analysis,SWOT Analysis
+74,Business & Management,Content Marketing,Copywriting
+99,Business & Management,Content Marketing,Storytelling
+128,Business & Management,CRM,CRM Fundamentals
+89,Business & Management,CRM,Microsoft Dynamics CRM
+90,Business & Management,CRM,Microsoft Dynamics CRM Customization
+94,Business & Management,CRM,PeopleSoft CRM 9.2
+130,Business & Management,CRM,Salesforce CRM
+103,Business & Management,CRM,Zoho CRM
+82,Business & Management,CRM & Marketing Platforms,HubSpot
+78,Business & Management,Digital Advertising,Facebook Ads
+79,Business & Management,Digital Advertising,Google Adwords
+84,Business & Management,Digital Advertising,LinkedIn Ads
+93,Business & Management,Digital Advertising,Pay-Per-Click Advertising (PPC)
+101,Business & Management,Digital Advertising,TikTok Ads
+102,Business & Management,Digital Advertising,Twitter Ads
+69,Business & Management,Digital Marketing,Affiliate Marketing
+73,Business & Management,Digital Marketing,Content Marketing Strategy
+75,Business & Management,Digital Marketing,Digital Marketing
+76,Business & Management,Digital Marketing,Email Campaigns
+85,Business & Management,Digital Marketing,Location-Based Marketing
+109,Business & Management,ERP,ERP Implimentation
+51,Business & Management,HR Compliance,Equal Employment Opportunity Laws (EEO)
+52,Business & Management,HR Compliance,ERISA
+53,Business & Management,HR Compliance,Fair Labor Standards Act (FLSA)
+54,Business & Management,HR Compliance,Family and Medical Leave Act (FMLA)
+50,Business & Management,HR Operations,Employee Relations
+58,Business & Management,HR Technology,HRIS fundamentals
+60,Business & Management,HR Technology,Oracle HRMS
+61,Business & Management,HR Technology,Paylocity
+55,Business & Management,Human Resources,HR Analytics
+56,Business & Management,Human Resources,HR General
+57,Business & Management,Human Resources,HR Operations
+86,Business & Management,Market Research,Market Research and Analysis
+100,Business & Management,Market Research,Surveys and Questionnaires
+70,Business & Management,Marketing,ATL Marketing
+71,Business & Management,Marketing,BTL Marketing
+72,Business & Management,Marketing,Campaign Management
+77,Business & Management,Marketing,Experiential Marketing
+87,Business & Management,Marketing,Marketing Fundamentals
+80,Business & Management,Marketing Analytics,Google Analytics
+67,Business & Management,Marketing Automation,Adobe Campaign Architect
+68,Business & Management,Marketing Automation,Adobe Campaign Developer
+88,Business & Management,Marketing Automation,Marketo
+45,Business & Management,Payroll & Compensation,ADP Payroll
+47,Business & Management,Payroll & Compensation,Canadian Payroll
+48,Business & Management,Payroll & Compensation,Compensation and Benefits
+62,Business & Management,Payroll & Compensation,Payroll
+63,Business & Management,Payroll & Compensation,Payroll (India)
+66,Business & Management,Payroll & Compensation,US Payroll
+49,Business & Management,Performance Management,Employee Performance Management
+127,Business & Management,Professional Skills,Conflict Management
+104,Business & Management,Project Management,Agile Program Management
+105,Business & Management,Project Management,Agile Project Management
+114,Business & Management,Project Management,Project Budgeting
+115,Business & Management,Project Management,Project Coordination and Resource Manangement
+116,Business & Management,Project Management,Project Management
+118,Business & Management,Project Management,Project Management Techniques
+119,Business & Management,Project Management,Project Planning and Execution
+120,Business & Management,Project Management,Project Risk Management
+124,Business & Management,Project Management,Stakeholder Management
+113,Business & Management,Project Management Methodologies,Prince2
+117,Business & Management,Project Management Methodologies,Project Management Methodologies and Frameworks
+126,Business & Management,Project Management Methodologies,Waterfall Methodology
+107,Business & Management,Project Management Tools,Confluence
+110,Business & Management,Project Management Tools,JIRA
+112,Business & Management,Project Management Tools,Microsoft Project
+64,Business & Management,Recruitment,Talent Acquisition
+95,Business & Management,Retail,Retail Fundamentals
+96,Business & Management,Sales,Sales
+129,Business & Management,Sales,Sales Negotiation
+83,Business & Management,SEO,Keyword Research and Analysis
+91,Business & Management,SEO,Off-Page SEO
+92,Business & Management,SEO,On-Page SEO
+97,Business & Management,SEO,Search Engine Marketing (SEM)
+98,Business & Management,SEO,SEO
+81,Business & Management,Social Media Marketing,Hootsuite
+46,Business & Management,Talent Acquisition,Boolean Search
+59,Business & Management,Workforce Management,Human Resource Allocation
+65,Business & Management,Workforce Management,Time Management
+131,Cloud & Infrastructure,AWS,Amazon API Gateway
+132,Cloud & Infrastructure,AWS,Amazon Athena
+133,Cloud & Infrastructure,AWS,Amazon Aurora
+134,Cloud & Infrastructure,AWS,Amazon CloudFront
+135,Cloud & Infrastructure,AWS,Amazon Cognito
+136,Cloud & Infrastructure,AWS,Amazon DocumentDB
+137,Cloud & Infrastructure,AWS,Amazon DynamoDB
+138,Cloud & Infrastructure,AWS,Amazon ECS
+139,Cloud & Infrastructure,AWS,Amazon ElastiCache
+140,Cloud & Infrastructure,AWS,Amazon EMR
+141,Cloud & Infrastructure,AWS,Amazon GuardDuty
+142,Cloud & Infrastructure,AWS,Amazon Kinesis
+143,Cloud & Infrastructure,AWS,Amazon Managed Streaming for Apache Kafka (MSK)
+144,Cloud & Infrastructure,AWS,Amazon Redshift
+145,Cloud & Infrastructure,AWS,Amazon SageMaker
+146,Cloud & Infrastructure,AWS,AWS
+147,Cloud & Infrastructure,AWS,AWS Backup
+148,Cloud & Infrastructure,AWS,AWS Cloud formation
+149,Cloud & Infrastructure,AWS,AWS CloudTrail
+150,Cloud & Infrastructure,AWS,AWS CloudWatch
+151,Cloud & Infrastructure,AWS,AWS CodeBuild
+152,Cloud & Infrastructure,AWS,AWS CodePipeline
+153,Cloud & Infrastructure,AWS,AWS Command Line Interface (CLI)
+154,Cloud & Infrastructure,AWS,AWS Config
+155,Cloud & Infrastructure,AWS,AWS Cost Optimization
+156,Cloud & Infrastructure,AWS,AWS EC2 T3 Instances
+157,Cloud & Infrastructure,AWS,AWS Elastic Compute Cloud (AWS EC2)
+158,Cloud & Infrastructure,AWS,AWS Elastic Kubernetes Service (EKS)
+159,Cloud & Infrastructure,AWS,AWS ELB (Elastic Load Balancing)
+160,Cloud & Infrastructure,AWS,AWS Glue
+161,Cloud & Infrastructure,AWS,AWS IAM
+162,Cloud & Infrastructure,AWS,AWS Lambda
+163,Cloud & Infrastructure,AWS,AWS Monitoring and Management Skill
+164,Cloud & Infrastructure,AWS,AWS Networking
+165,Cloud & Infrastructure,AWS,AWS Organizations
+166,Cloud & Infrastructure,AWS,AWS RDS
+167,Cloud & Infrastructure,AWS,AWS Serverless Application Model (AWS SAM)
+168,Cloud & Infrastructure,AWS,AWS Simple Notification Service (SNS)
+169,Cloud & Infrastructure,AWS,AWS Simple Queue Service (SQS)
+170,Cloud & Infrastructure,AWS,AWS Simple Storage Service (AWS S3)
+171,Cloud & Infrastructure,AWS,AWS VPC
+172,Cloud & Infrastructure,Azure,Azure
+173,Cloud & Infrastructure,Azure,Azure Active Directory (Azure AD/MS Entra ID)
+174,Cloud & Infrastructure,Azure,Azure AD MFA
+175,Cloud & Infrastructure,Azure,Azure API Management
+176,Cloud & Infrastructure,Azure,Azure Application Gateway
+177,Cloud & Infrastructure,Azure,Azure Application Insights
+178,Cloud & Infrastructure,Azure,Azure Blob Storage
+179,Cloud & Infrastructure,Azure,Azure Command-Line Interface (CLI)
+180,Cloud & Infrastructure,Azure,Azure Cosmos DB
+181,Cloud & Infrastructure,Azure,Azure Cost Optimization
+182,Cloud & Infrastructure,Azure,Azure Data Factory
+183,Cloud & Infrastructure,Azure,Azure Data Lake Storage
+184,Cloud & Infrastructure,Azure,Azure Databricks
+185,Cloud & Infrastructure,Azure,Azure DevOps
+186,Cloud & Infrastructure,Azure,Azure Event Hubs
+187,Cloud & Infrastructure,Azure,Azure Firewall Premium
+188,Cloud & Infrastructure,Azure,Azure Firewall Standard
+189,Cloud & Infrastructure,Azure,Azure Functions
+190,Cloud & Infrastructure,Azure,Azure Key Vault
+191,Cloud & Infrastructure,Azure,Azure Kubernetes Service (AKS)
+192,Cloud & Infrastructure,Azure,Azure Load Balancer
+193,Cloud & Infrastructure,Azure,Azure Logic Apps
+194,Cloud & Infrastructure,Azure,Azure ML (Machine Learning)
+195,Cloud & Infrastructure,Azure,Azure Monitor
+196,Cloud & Infrastructure,Azure,Azure OpenAI
+197,Cloud & Infrastructure,Azure,Azure Pipelines
+198,Cloud & Infrastructure,Azure,Azure Resource Graph
+199,Cloud & Infrastructure,Azure,Azure Security Center (MS Defender for Cloud)
+200,Cloud & Infrastructure,Azure,Azure Service Bus
+201,Cloud & Infrastructure,Azure,Azure SQL Database
+202,Cloud & Infrastructure,Azure,Azure Stream Analytics
+203,Cloud & Infrastructure,Azure,Azure Synapse Analytics
+204,Cloud & Infrastructure,Azure,Azure Virtual Network
+205,Cloud & Infrastructure,Azure,Azure VMs
+206,Cloud & Infrastructure,Azure,Azure VMware
+207,Cloud & Infrastructure,Azure,Azure Web Application Firewall (WAF)
+208,Cloud & Infrastructure,Cyber Security,AppScan
+209,Cloud & Infrastructure,Cyber Security,ArcSight
+210,Cloud & Infrastructure,Cyber Security,Blockchain
+211,Cloud & Infrastructure,Cyber Security,Blockchain Architecture
+212,Cloud & Infrastructure,Cyber Security,Burp Suite
+213,Cloud & Infrastructure,Cyber Security,Business Continuity and Disaster Recovery (BCDR)
+214,Cloud & Infrastructure,Cyber Security,Cortex XDR
+215,Cloud & Infrastructure,Cyber Security,Cryptography
+216,Cloud & Infrastructure,Cyber Security,Data Loss Prevention (DLP)
+217,Cloud & Infrastructure,Cyber Security,Decentralized Applications (DApps)
+218,Cloud & Infrastructure,Cyber Security,Enterprise Security Fundamentals
+219,Cloud & Infrastructure,Cyber Security,Fortify
+220,Cloud & Infrastructure,Cyber Security,Fortinet
+221,Cloud & Infrastructure,Cyber Security,Fortinet NSE 1 (Network Security Expert)
+222,Cloud & Infrastructure,Cyber Security,Fortinet NSE 2 (Network Security Expert)
+223,Cloud & Infrastructure,Cyber Security,HashiCorp Vault
+224,Cloud & Infrastructure,Cyber Security,Incident Triage and Analysis
+225,Cloud & Infrastructure,Cyber Security,Information Security Policy (ISP)
+226,Cloud & Infrastructure,Cyber Security,Intrusion Detection and Prevention System (IDPS)
+227,Cloud & Infrastructure,Cyber Security,NIST Cybersecurity Framework (CSF)
+228,Cloud & Infrastructure,Cyber Security,Open Vulnerability Assessment Scanner (OpenVAS)
+229,Cloud & Infrastructure,Cyber Security,Owasp
+230,Cloud & Infrastructure,Cyber Security,OWASP ZAP
+231,Cloud & Infrastructure,Cyber Security,Palo Alto Networks Firewall
+232,Cloud & Infrastructure,Cyber Security,Personally Identifiable Information
+233,Cloud & Infrastructure,Cyber Security,Proofpoint
+234,Cloud & Infrastructure,Cyber Security,SABSA (Sherwood Applied Business Security Architecture)
+235,Cloud & Infrastructure,Cyber Security,SAML (Security Assertion Markup Language)
+236,Cloud & Infrastructure,Cyber Security,Secure Coding Practices
+237,Cloud & Infrastructure,Cyber Security,Secure Software Design
+238,Cloud & Infrastructure,Cyber Security,Security Assessment
+239,Cloud & Infrastructure,Cyber Security,Security Engineering
+240,Cloud & Infrastructure,Cyber Security,Security Incident Response
+241,Cloud & Infrastructure,Cyber Security,Security Information and Event Management (SIEM)
+242,Cloud & Infrastructure,Cyber Security,SSL Certificates
+243,Cloud & Infrastructure,Cyber Security,SSL Pinning
+244,Cloud & Infrastructure,Cyber Security,SSO Authentication
+245,Cloud & Infrastructure,Cyber Security,ThreatConnect
+246,Cloud & Infrastructure,Cyber Security,Vulnerability Identification
+247,Cloud & Infrastructure,Cyber Security,Web Security
+248,Cloud & Infrastructure,Cyber Security,Wi-Fi Protected Access (WPA)
+249,Cloud & Infrastructure,Cyber Security,WPA2 (Wi-Fi Protected Access 2)
+250,Cloud & Infrastructure,DevOps & SRE,Ansible
+251,Cloud & Infrastructure,DevOps & SRE,Argo CD
+252,Cloud & Infrastructure,DevOps & SRE,Batch Scripting
+253,Cloud & Infrastructure,DevOps & SRE,Bitbucket
+254,Cloud & Infrastructure,DevOps & SRE,Celery
+255,Cloud & Infrastructure,DevOps & SRE,Chef
+256,Cloud & Infrastructure,DevOps & SRE,CI and CD
+257,Cloud & Infrastructure,DevOps & SRE,Cloud Fundamentals
+258,Cloud & Infrastructure,DevOps & SRE,Devops Fundamentals
+259,Cloud & Infrastructure,DevOps & SRE,DevSecOps
+260,Cloud & Infrastructure,DevOps & SRE,Docker
+261,Cloud & Infrastructure,DevOps & SRE,Elasticsearch
+262,Cloud & Infrastructure,DevOps & SRE,Git
+263,Cloud & Infrastructure,DevOps & SRE,Gitflow
+264,Cloud & Infrastructure,DevOps & SRE,Github
+265,Cloud & Infrastructure,DevOps & SRE,GitHub Actions
+266,Cloud & Infrastructure,DevOps & SRE,GitHub Projects
+267,Cloud & Infrastructure,DevOps & SRE,GitHub Wiki
+268,Cloud & Infrastructure,DevOps & SRE,Gitlab
+269,Cloud & Infrastructure,DevOps & SRE,Grafana
+270,Cloud & Infrastructure,DevOps & SRE,Jenkins
+271,Cloud & Infrastructure,DevOps & SRE,Kibana
+272,Cloud & Infrastructure,DevOps & SRE,Kubernetes
+273,Cloud & Infrastructure,DevOps & SRE,Linux Administration
+274,Cloud & Infrastructure,DevOps & SRE,Logstash
+275,Cloud & Infrastructure,DevOps & SRE,Nagios
+276,Cloud & Infrastructure,DevOps & SRE,Networks
+277,Cloud & Infrastructure,DevOps & SRE,OpenShift
+278,Cloud & Infrastructure,DevOps & SRE,ParkMyCloud
+279,Cloud & Infrastructure,DevOps & SRE,Pivotal Cloud Foundry (PCF)
+280,Cloud & Infrastructure,DevOps & SRE,Puppet
+281,Cloud & Infrastructure,DevOps & SRE,RabbitMQ
+282,Cloud & Infrastructure,DevOps & SRE,Sensu
+283,Cloud & Infrastructure,DevOps & SRE,Shell/Bash Scripting
+284,Cloud & Infrastructure,DevOps & SRE,SUSE Linux
+285,Cloud & Infrastructure,DevOps & SRE,Terraform
+286,Cloud & Infrastructure,DevOps & SRE,Turbonomics
+287,Cloud & Infrastructure,DevOps & SRE,Ubuntu
+288,Cloud & Infrastructure,DevOps & SRE,Unix
+289,Cloud & Infrastructure,DevOps & SRE,Virtualization
+290,Cloud & Infrastructure,DevOps & SRE,Vmware
+291,Cloud & Infrastructure,DevOps & SRE,Windows System Admin
+292,Cloud & Infrastructure,Google Cloud,Google BigQuery
+293,Cloud & Infrastructure,Google Cloud,Google Cloud Data Catalog
+294,Cloud & Infrastructure,Google Cloud,Google Cloud Data Fusion
+295,Cloud & Infrastructure,Google Cloud,Google Cloud Dataflow
+296,Cloud & Infrastructure,Google Cloud,Google Cloud Dataproc
+297,Cloud & Infrastructure,Google Cloud,Google Cloud Functions
+298,Cloud & Infrastructure,Google Cloud,Google Cloud Monitoring
+299,Cloud & Infrastructure,Google Cloud,Google Cloud Platform
+300,CRM Systems (Salesforce),Salesforce,Force
+301,CRM Systems (Salesforce),Salesforce,Salesforce Admin
+302,CRM Systems (Salesforce),Salesforce,Salesforce Apex
+303,CRM Systems (Salesforce),Salesforce,Salesforce B2B Commerce
+304,CRM Systems (Salesforce),Salesforce,Salesforce CPQ
+305,CRM Systems (Salesforce),Salesforce,Salesforce Financial Services Cloud
+306,CRM Systems (Salesforce),Salesforce,Salesforce Lightning
+307,CRM Systems (Salesforce),Salesforce,Salesforce Omnistudio
+308,CRM Systems (Salesforce),Salesforce,Salesforce Platform Developer
+309,CRM Systems (Salesforce),Salesforce,Salesforce Sales Cloud
+310,CRM Systems (Salesforce),Salesforce,Salesforce Service Cloud
+311,CRM Systems (Salesforce),Salesforce,VisualForce
+312,Data & AI,Artificial Intelligence,AI Privacy and Governance
+313,Data & AI,Artificial Intelligence,Apache MXNet
+314,Data & AI,Artificial Intelligence,Artificial Intelligence and Machine Learning
+315,Data & AI,Artificial Intelligence,Computer Vision
+316,Data & AI,Artificial Intelligence,Generative AI (GenAI)
+317,Data & AI,Artificial Intelligence,IBM Watson Studio
+318,Data & AI,Artificial Intelligence,Keras
+319,Data & AI,Artificial Intelligence,Large language models (LLMs)
+320,Data & AI,Artificial Intelligence,Meta AI
+321,Data & AI,Artificial Intelligence,Microsoft Cognitive Toolkit (CNTK)
+322,Data & AI,Artificial Intelligence,MLOps
+323,Data & AI,Artificial Intelligence,Natural language processing
+324,Data & AI,Artificial Intelligence,Neural Network
+325,Data & AI,Artificial Intelligence,Object Detection Algorithms
+326,Data & AI,Artificial Intelligence,OpenCV
+327,Data & AI,Artificial Intelligence,Prompt Engineering
+328,Data & AI,Artificial Intelligence,Pytorch
+329,Data & AI,Artificial Intelligence,Reinforcement Learning (RL)
+330,Data & AI,Artificial Intelligence,Scikit
+331,Data & AI,Artificial Intelligence,TensorFlow
+332,Data & AI,Big Data,Apache Hadoop
+333,Data & AI,Big Data,Apache Hbase
+334,Data & AI,Big Data,Apache Parquet
+335,Data & AI,Big Data,Apache ZooKeeper
+336,Data & AI,Big Data,Confluent Kafka
+337,Data & AI,Big Data,Hive
+338,Data & AI,Big Data,Map Reduce
+339,Data & AI,Data Analytics,Splunk
+340,Data & AI,Data Architecture,Kappa Architecture
+341,Data & AI,Data Architecture,Lambda Architecture
+342,Data & AI,Data Engineering,Airflow
+343,Data & AI,Data Engineering,Apache Beam
+344,Data & AI,Robotics,Robot Operating System (ROS)
+345,Data & AI,Robotics,Robotics System Design
+346,Data & AI,Robotics,"Sensors, actuators, and control systems"
+347,Data Science & Analytics,Big Data,Databricks
+348,Data Science & Analytics,Big Data,Delta Lake
+349,Data Science & Analytics,Big Data,Spark
+350,Data Science & Analytics,Data Analytics,Data Analysis
+351,Data Science & Analytics,Data Analytics,Dremio
+352,Data Science & Analytics,Data Analytics,IBM Cognos Analytics
+353,Data Science & Analytics,Data Analytics,Microsoft Fabric
+354,Data Science & Analytics,Data Analytics,Qlik Sense
+355,Data Science & Analytics,Data Analytics,QlikView
+356,Data Science & Analytics,Data Analytics,Tableau
+357,Data Science & Analytics,Data Backup,Commvault
+358,Data Science & Analytics,Data Backup,Data Backup and Recovery Technologies
+359,Data Science & Analytics,Data Backup,Veritas NetBackup
+360,Data Science & Analytics,Data Engineering,Data Ingestion
+361,Data Science & Analytics,Data Engineering,Data Transformation
+362,Data Science & Analytics,Data Engineering,Data Warehousing
+363,Data Science & Analytics,Data Engineering,Kafka
+364,Data Science & Analytics,Data Engineering,Stream Processing
+365,Data Science & Analytics,Data Governance,Collibra Data Lineage
+366,Data Science & Analytics,Data Governance,Data Cataloging
+367,Data Science & Analytics,Data Governance,Data Governance
+368,Data Science & Analytics,Data Governance,Data Privacy
+369,Data Science & Analytics,Data Integration,Ab Initio
+370,Data Science & Analytics,Data Integration,Data Integration
+371,Data Science & Analytics,Data Integration,Data Migration
+372,Data Science & Analytics,Data Integration,IBM Sterling Transformation Extender (ITX)
+373,Data Science & Analytics,Data Integration,Informatica Intelligent Cloud Services (IICS)
+374,Data Science & Analytics,Data Integration,Informatica PowerCenter
+375,Data Science & Analytics,Data Integration,Mulesoft
+376,Data Science & Analytics,Data Integration,Talend
+377,Data Science & Analytics,Data Management,Informatica MDM
+378,Data Science & Analytics,Data Modeling,Data Flow Diagram (DFD)
+379,Data Science & Analytics,Data Modeling,Data Modelling
+380,Data Science & Analytics,Data Quality,Great Expectations (GX)
+381,Data Science & Analytics,Data Science,Data Cleaning Techniques
+382,Data Science & Analytics,Data Science,Data Exploration
+383,Data Science & Analytics,Data Science,Data Mining
+384,Data Science & Analytics,Data Science,Data Science Fundamentals
+385,Data Science & Analytics,Data Science,Data Wrangling
+386,Data Science & Analytics,Data Science,ELKI - Data Mining Framework
+387,Data Science & Analytics,Data Science,R
+388,Data Science & Analytics,Data Security,Data Security
+389,Data Science & Analytics,Data Security,Data Security and Backup
+390,Data Science & Analytics,Monitoring & Observability,AppDynamics
+391,Data Science & Analytics,Monitoring & Observability,Datadog
+392,Data Science & Analytics,Monitoring & Observability,IBM Instana
+393,Data Science & Analytics,Monitoring & Observability,New Relic
+394,Data Science & Analytics,Monitoring & Observability,System and Database Monitoring
+395,Data Science & Analytics,Monitoring & Observability,Zabbix
+396,Data Science & Analytics,Programming Languages,AWK Programming Language
+397,Data Science & Analytics,Software Quality,SonarQube
+398,Data Science & Analytics,Statistics,Basic Statistics
+399,Data Science & Analytics,Statistics,Probability
+400,Data Science & Analytics,Statistics,Stata software
+401,Data Science & Analytics,Statistics,Statistics
+402,Databases & SQL,Cloud Data Platforms,Snowflake Admin
+403,Databases & SQL,Cloud Data Platforms,Snowflake Data Warehouse
+404,Databases & SQL,Data Analytics,SQL Server Analysis Services (SSAS)
+405,Databases & SQL,Data Analytics,SQL Server Reporting Services (SSRS)
+406,Databases & SQL,Data Engineering,Extract Transform and Load (ETL)
+407,Databases & SQL,Data Integration,IBM InfoSphere DataStage
+408,Databases & SQL,Data Integration,Infomatica
+409,Databases & SQL,Data Integration,SSIS
+410,Databases & SQL,Data Management,Informatica PIM
+411,Databases & SQL,Data Storage,NetApp
+412,Databases & SQL,Database,Sybase Developer
+413,Databases & SQL,Database,Teradata DBA
+414,Databases & SQL,Database,Teradata Developer
+415,Databases & SQL,Database,Transact-SQL (T-SQL)
+416,Databases & SQL,Database Administration,MySQL Database Administrator
+417,Databases & SQL,Database Administration,SQL Server DBA
+418,Databases & SQL,Database Design,RDBMS Design
+419,Databases & SQL,Database Frameworks,Sequelize ORM
+420,Databases & SQL,Database Management,Database Management System
+421,Databases & SQL,Database Management,Database Performance Tuning
+422,Databases & SQL,Database Tools,SQL Server Management Studio (SSMS)
+423,Databases & SQL,NoSQL Databases,Apache CouchDB
+424,Databases & SQL,NoSQL Databases,Cassandra
+425,Databases & SQL,NoSQL Databases,MongoDB
+426,Databases & SQL,NoSQL Databases,Neo4J
+427,Databases & SQL,NoSQL Databases,NoSQL
+428,Databases & SQL,NoSQL Databases,Redis
+429,Databases & SQL,Relational Databases,IBM DB2
+430,Databases & SQL,Relational Databases,IBM DB2 11.1
+431,Databases & SQL,Relational Databases,Maria DB
+432,Databases & SQL,Relational Databases,MySQL
+433,Databases & SQL,Relational Databases,Oracle Database 19c
+434,Databases & SQL,Relational Databases,Postgresql
+435,Databases & SQL,Relational Databases,SQL Server
+436,Databases & SQL,Relational Databases,SQL Server 2017
+437,Databases & SQL,Relational Databases,SQLite
+438,Databases & SQL,Relational Databases,Sybase ASA
+439,Databases & SQL,Relational Databases,Sybase ASE
+440,Databases & SQL,SQL & Query Languages,Oracle SQL
+441,Databases & SQL,SQL & Query Languages,PL/SQL
+442,Databases & SQL,SQL & Query Languages,SQL
+446,ERP Systems (SAP),ERP Systems,ERP
+453,ERP Systems (SAP),SAP Administration,SAP Basis Administrator
+445,ERP Systems (SAP),SAP Analytics,BI/BW
+450,ERP Systems (SAP),SAP Analytics,SAP Analytics
+451,ERP Systems (SAP),SAP Analytics,SAP Analytics Cloud
+457,ERP Systems (SAP),SAP Analytics,SAP BusinessObjects
+469,ERP Systems (SAP),SAP Analytics,SAP Lumira
+476,ERP Systems (SAP),SAP Asset Management,SAP PM
+468,ERP Systems (SAP),SAP Customer Experience,SAP Hybris (Commerce Cloud)
+460,ERP Systems (SAP),SAP Data Management,SAP Data Services
+470,ERP Systems (SAP),SAP Data Management,SAP Master Data Governance
+471,ERP Systems (SAP),SAP Data Management,SAP MDM
+448,ERP Systems (SAP),SAP Database & Platform,HANA
+484,ERP Systems (SAP),SAP Database & Platform,SAP SQL Anywhere
+443,ERP Systems (SAP),SAP Development,ABAP
+444,ERP Systems (SAP),SAP Development,ABAP for SAP S/4HANA
+449,ERP Systems (SAP),SAP Development,SAP ABAP Cloud
+455,ERP Systems (SAP),SAP ERP,SAP Business Suite
+461,ERP Systems (SAP),SAP ERP,SAP ECC
+481,ERP Systems (SAP),SAP ERP,SAP S/4HANA
+447,ERP Systems (SAP),SAP Finance,FI
+454,ERP Systems (SAP),SAP Finance,SAP BPC
+463,ERP Systems (SAP),SAP Finance,SAP FICO
+488,ERP Systems (SAP),SAP Finance,SAP Vendor Invoice Management
+466,ERP Systems (SAP),SAP Human Resources,SAP HCM
+467,ERP Systems (SAP),SAP Human Resources,SAP HR
+485,ERP Systems (SAP),SAP Human Resources,SAP SuccessFactors
+459,ERP Systems (SAP),SAP Integration,SAP Cloud Platform Integration
+475,ERP Systems (SAP),SAP Integration,SAP PI/PO
+477,ERP Systems (SAP),SAP Manufacturing,SAP PP
+456,ERP Systems (SAP),SAP Platform,SAP Business Technology Platform
+458,ERP Systems (SAP),SAP Platform,SAP Cloud Platform
+452,ERP Systems (SAP),SAP Procurement,SAP Ariba
+472,ERP Systems (SAP),SAP Procurement,SAP MM
+478,ERP Systems (SAP),SAP Quality Management,SAP QM
+479,ERP Systems (SAP),SAP Retail,SAP Retail
+474,ERP Systems (SAP),SAP Sales,SAP Order to Cash (O2C)
+482,ERP Systems (SAP),SAP Sales,SAP SD
+465,ERP Systems (SAP),SAP Security,SAP GRC
+480,ERP Systems (SAP),SAP Security,SAP Roles and Authorizations
+483,ERP Systems (SAP),SAP Security,SAP Security and Administration
+462,ERP Systems (SAP),SAP Supply Chain,SAP EWM
+473,ERP Systems (SAP),SAP Supply Chain,SAP OPP
+486,ERP Systems (SAP),SAP Supply Chain,SAP TM (Transportation Management)
+489,ERP Systems (SAP),SAP Supply Chain,SAP WMS
+464,ERP Systems (SAP),SAP User Experience,SAP Fiori
+487,ERP Systems (SAP),SAP User Experience,SAP UI5
+507,General Aptitude,English Language,Basic English
+508,General Aptitude,English Language,Business English
+509,General Aptitude,English Language,Fill in the Blanks
+510,General Aptitude,English Language,General Computer Literacy
+511,General Aptitude,English Language,Listening Comprehension
+512,General Aptitude,English Language,Parajumble
+513,General Aptitude,English Language,Reading Comprehension
+514,General Aptitude,English Language,Sentence Correction
+515,General Aptitude,English Language,"Vocabulary, Antonym, Synonym"
+490,General Aptitude,Logical Reasoning,Attention to Detail
+491,General Aptitude,Logical Reasoning,Blood Relations
+492,General Aptitude,Logical Reasoning,Case Study Puzzles
+493,General Aptitude,Logical Reasoning,Critical Reasoning
+494,General Aptitude,Logical Reasoning,Data Interpretation
+495,General Aptitude,Logical Reasoning,Decision Making
+496,General Aptitude,Logical Reasoning,Diagrammatic and Spatial Reasoning
+497,General Aptitude,Logical Reasoning,Directional Puzzles
+498,General Aptitude,Logical Reasoning,Flowcharts
+499,General Aptitude,Logical Reasoning,General Awareness
+500,General Aptitude,Logical Reasoning,Mechanical Reasoning
+501,General Aptitude,Logical Reasoning,Patterns
+502,General Aptitude,Quantitative Ability,Advanced Numeric Ability
+503,General Aptitude,Quantitative Ability,Basic Arithmetic
+504,General Aptitude,Quantitative Ability,Basic Mathematics
+505,General Aptitude,Quantitative Ability,Geometry and Mensuration
+506,General Aptitude,Quantitative Ability,Number Series
+516,Microsoft & Oracle Stacks,.NET Development,.NET 3.5
+517,Microsoft & Oracle Stacks,.NET Development,.NET 6.0
+518,Microsoft & Oracle Stacks,.NET Development,.NET 7.0
+519,Microsoft & Oracle Stacks,.NET Development,.NET 8.0
+520,Microsoft & Oracle Stacks,.NET Development,.NET Core
+521,Microsoft & Oracle Stacks,.NET Development,.NET Core 5.0
+522,Microsoft & Oracle Stacks,.NET Development,.NET Framework 4.6
+524,Microsoft & Oracle Stacks,.NET Development,Active Server Pages
+525,Microsoft & Oracle Stacks,.NET Development,ADO.NET
+526,Microsoft & Oracle Stacks,.NET Development,ASP NET
+527,Microsoft & Oracle Stacks,.NET Development,ASP.NET Core
+528,Microsoft & Oracle Stacks,.NET Development,ASP.NET Core MVC
+529,Microsoft & Oracle Stacks,.NET Development,ASP.NET Core Web API
+530,Microsoft & Oracle Stacks,.NET Development,ASP.NET MVC 2.0
+531,Microsoft & Oracle Stacks,.NET Development,ASP.NET MVC 3.0
+532,Microsoft & Oracle Stacks,.NET Development,ASP.NET MVC 4.0
+533,Microsoft & Oracle Stacks,.NET Development,ASP.NET Web API
+534,Microsoft & Oracle Stacks,.NET Development,Automation using C#
+537,Microsoft & Oracle Stacks,.NET Development,Blazor
+539,Microsoft & Oracle Stacks,.NET Development,Dapper ORM
+540,Microsoft & Oracle Stacks,.NET Development,Entity Framework
+541,Microsoft & Oracle Stacks,.NET Development,Language-Integrated Query (LINQ)
+579,Microsoft & Oracle Stacks,.NET Development,WCF
+583,Microsoft & Oracle Stacks,.NET Development,Windows Presentation Foundation (WPF)
+545,Microsoft & Oracle Stacks,Business Intelligence,Microsoft BI
+592,Microsoft & Oracle Stacks,Business Intelligence,Oracle BI Publisher
+593,Microsoft & Oracle Stacks,Business Intelligence,Oracle Business Intelligence Enterprise Edition (OBIEE)
+565,Microsoft & Oracle Stacks,Business Intelligence,Power BI
+598,Microsoft & Oracle Stacks,Database Administration,Oracle DBA
+577,Microsoft & Oracle Stacks,Development Tools,Visual Studio
+580,Microsoft & Oracle Stacks,Development Tools,WinDbg
+542,Microsoft & Oracle Stacks,Microsoft Certifications,MCSA
+543,Microsoft & Oracle Stacks,Microsoft Cloud,Microsoft 365 Administration
+554,Microsoft & Oracle Stacks,Microsoft Cloud,Microsoft Graph API
+555,Microsoft & Oracle Stacks,Microsoft Cloud,Microsoft Graph SDK
+557,Microsoft & Oracle Stacks,Microsoft Cloud,Microsoft Intune
+564,Microsoft & Oracle Stacks,Microsoft Cloud,Office 365 migration
+544,Microsoft & Oracle Stacks,Microsoft Dynamics,Microsoft 365 Dynamics Developer
+547,Microsoft & Oracle Stacks,Microsoft Dynamics,Microsoft Dynamics 365
+548,Microsoft & Oracle Stacks,Microsoft Dynamics,Microsoft Dynamics 365 CRM Developer
+549,Microsoft & Oracle Stacks,Microsoft Dynamics,Microsoft Dynamics 365 ERP
+550,Microsoft & Oracle Stacks,Microsoft Dynamics,Microsoft Dynamics AX
+551,Microsoft & Oracle Stacks,Microsoft Dynamics,Microsoft Dynamics FO
+552,Microsoft & Oracle Stacks,Microsoft Dynamics,Microsoft Dynamics NAV
+523,Microsoft & Oracle Stacks,Microsoft Infrastructure,Active Directory
+553,Microsoft & Oracle Stacks,Microsoft Infrastructure,Microsoft Endpoint Configuration Manager
+566,Microsoft & Oracle Stacks,Microsoft Infrastructure,Powershell
+572,Microsoft & Oracle Stacks,Microsoft Infrastructure,System Center Operations Manager (SCOM)
+581,Microsoft & Oracle Stacks,Microsoft Infrastructure,Windows Autopilot
+536,Microsoft & Oracle Stacks,Microsoft Integration,BizTalk Server 2020
+535,Microsoft & Oracle Stacks,Microsoft Security,BitLocker
+546,Microsoft & Oracle Stacks,Microsoft Security,Microsoft Defender
+567,Microsoft & Oracle Stacks,Microsoft Security,Privileged Identity Management (PIM)
+562,Microsoft & Oracle Stacks,Microsoft Tools,Microsoft Visio
+594,Microsoft & Oracle Stacks,Oracle Cloud,Oracle Cloud ERP
+595,Microsoft & Oracle Stacks,Oracle Cloud,Oracle Cloud Infrastructure
+596,Microsoft & Oracle Stacks,Oracle Cloud,Oracle Compute Cloud
+601,Microsoft & Oracle Stacks,Oracle Cloud,Oracle Exadata Cloud Service
+608,Microsoft & Oracle Stacks,Oracle Cloud,Oracle Mobile Cloud Service (MCS)
+611,Microsoft & Oracle Stacks,Oracle CRM,Oracle Siebel
+602,Microsoft & Oracle Stacks,Oracle Database,Oracle Exadata Database Machine
+607,Microsoft & Oracle Stacks,Oracle Development,Oracle Mobile Application Framework
+599,Microsoft & Oracle Stacks,Oracle ERP,Oracle EBS Financials
+600,Microsoft & Oracle Stacks,Oracle ERP,Oracle E-Business Suite (EBS)
+609,Microsoft & Oracle Stacks,Oracle ERP,Oracle Order Management
+588,Microsoft & Oracle Stacks,Oracle Middleware,Oracle Access Manager
+590,Microsoft & Oracle Stacks,Oracle Middleware,Oracle Application Server 10g
+591,Microsoft & Oracle Stacks,Oracle Middleware,Oracle Application Server 11g
+603,Microsoft & Oracle Stacks,Oracle Middleware,Oracle HTTP Server
+610,Microsoft & Oracle Stacks,Oracle Middleware,Oracle Service Bus
+612,Microsoft & Oracle Stacks,Oracle Middleware,Oracle SOA Suite 12c
+613,Microsoft & Oracle Stacks,Oracle Middleware,Oracle WebLogic Server 12c
+589,Microsoft & Oracle Stacks,Oracle Security,Oracle Advanced Security
+597,Microsoft & Oracle Stacks,Oracle Security,Oracle Database Security
+604,Microsoft & Oracle Stacks,Oracle Security,Oracle Identity and Access Management Security
+605,Microsoft & Oracle Stacks,Oracle Security,Oracle Identity Governance
+606,Microsoft & Oracle Stacks,Oracle Security,Oracle Identity Manager
+558,Microsoft & Oracle Stacks,Power Platform,Microsoft Power Apps
+559,Microsoft & Oracle Stacks,Power Platform,Microsoft Power Automate
+560,Microsoft & Oracle Stacks,Power Platform,Microsoft Power Fx
+561,Microsoft & Oracle Stacks,Power Platform,Microsoft Power Platform
+538,Microsoft & Oracle Stacks,Programming Languages,C#
+563,Microsoft & Oracle Stacks,Programming Languages,Microsoft Visual C++
+574,Microsoft & Oracle Stacks,Programming Languages,VB NET
+575,Microsoft & Oracle Stacks,Programming Languages,VBScript
+576,Microsoft & Oracle Stacks,Programming Languages,Visual Basic for Applications (VBA)
+568,Microsoft & Oracle Stacks,SharePoint,SharePoint Client-side Object Model (CSOM)
+569,Microsoft & Oracle Stacks,SharePoint,SharePoint Framework (SPFx)
+570,Microsoft & Oracle Stacks,SharePoint,SharePoint REST API
+571,Microsoft & Oracle Stacks,SharePoint,SharePoint Server-Side Object Model (SSOM)
+587,Microsoft & Oracle Stacks,Testing Tools,xUnit.net
+573,Microsoft & Oracle Stacks,Version Control,TortoiseSVN
+578,Microsoft & Oracle Stacks,Version Control,VisualSVN
+556,Microsoft & Oracle Stacks,Virtualization,Microsoft Hyper-V
+582,Microsoft & Oracle Stacks,Windows Development,Windows Driver Frameworks
+584,Microsoft & Oracle Stacks,Windows Server,Windows Server 2012
+585,Microsoft & Oracle Stacks,Windows Server,Windows Server 2016
+586,Microsoft & Oracle Stacks,Windows Server,Windows Server Administrator
+614,Networking & Telecom, Automotive Networking  ,LIN (Local Interconnect Network)
+615,Networking & Telecom, Cloud Security         ,Security and Cloud
+616,Networking & Telecom, Industrial Networking  ,Modbus RTU Protocol
+617,Networking & Telecom, Industrial Networking  ,Modbus TCP/IP
+618,Networking & Telecom, IT Support             ,Desktop Support
+619,Networking & Telecom, IT Support             ,Outlook Configuration
+620,Networking & Telecom, IT Support             ,Windows OS Installation
+621,Networking & Telecom, Network Architecture   ,Campus Area Network (CAN)
+622,Networking & Telecom, Network Architecture   ,Local Area Network (LAN)
+623,Networking & Telecom, Network Architecture   ,Network Topology
+624,Networking & Telecom, Network Architecture   ,Wide Area Network (WAN)
+625,Networking & Telecom, Network Certifications ,CCNA
+626,Networking & Telecom, Network Certifications ,CCNP
+627,Networking & Telecom, Network Infrastructure ,Analog and Digital Gateways
+628,Networking & Telecom, Network Infrastructure ,LAN VPN and Networking Hardware
+629,Networking & Telecom, Network Management     ,Quality of service (QoS)
+630,Networking & Telecom, Network Monitoring     ,Icinga
+631,Networking & Telecom, Network Monitoring     ,Simple Network Management Protocol (SNMP)
+632,Networking & Telecom, Network Protocols      ,TCP/IP (Internet Protocol suite)
+633,Networking & Telecom, Network Protocols      ,Transmission Control Protocol (TCP)
+634,Networking & Telecom, Network Protocols      ,UDP (User Datagram Protocol)
+635,Networking & Telecom, Network Security       ,Firewall
+636,Networking & Telecom, Network Security       ,Network Security Solutions
+637,Networking & Telecom, Network Security       ,Network Segmentation
+638,Networking & Telecom, Network Services       ,Domain Name System (DNS)
+639,Networking & Telecom, Network Services       ,Dynamic Host Configuration Protocol (DHCP)
+640,Networking & Telecom, Network Services       ,Simple Mail Transfer Protocol (SMTP)
+641,Networking & Telecom, Network Technologies   ,Ethernet
+642,Networking & Telecom, Routing & Switching    ,Network Routing Protocols
+643,Networking & Telecom, Routing & Switching    ,Network Switch Management
+644,Networking & Telecom, Routing & Switching    ,Routing and Switching
+645,Networking & Telecom, Telecom Networking     ,Control and User Plane Separation (CUPS)
+646,Networking & Telecom, Voice Networking       ,VoIP Protocols
+647,Networking & Telecom, VPN & Remote Access    ,Checkpoint VPN
+648,Networking & Telecom, VPN & Remote Access    ,FortiClient VPN
+649,Networking & Telecom, VPN & Remote Access    ,FortiGate VPN
+650,Networking & Telecom, VPN & Remote Access    ,IP-VPN (Internet Protocol Virtual Private Network)
+651,Networking & Telecom, VPN & Remote Access    ,Juniper Secure Connect
+652,Networking & Telecom, VPN & Remote Access    ,Virtual Private Network (VPN)
+653,Networking & Telecom, Wireless Networking    ,Bluetooth Low Energy (BLE)
+654,Networking & Telecom, Wireless Networking    ,Wi-Fi 6 (802.11ax)
+655,Networking & Telecom, Wireless Networking    ,Wireless Network Design
+656,Networking & Telecom, Wireless Networking    ,Wireless Networking
+657,Office & Productivity,MS Office,Microsoft Powerpoint
+658,Office & Productivity,MS Office,MS Excel
+659,Office & Productivity,MS Office,MS Word
+660,Office & Productivity,MS Office,Office 365
+661,Software & Web Development, Android Development           ,Build Variants - Android
+662,Software & Web Development, Android Development           ,Camera2 API
+663,Software & Web Development, Android Development           ,CameraX API
+664,Software & Web Development, Android Development           ,Jetpack Compose
+665,Software & Web Development, Android Development           ,Product Flavors - Android
+666,Software & Web Development, API Development               ,GraphQL
+667,Software & Web Development, Application Development       ,Roku SDK
+668,Software & Web Development, Artificial Intelligence       ,Decision Trees
+669,Software & Web Development, Automotive Software           ,Android Automotive Operating System
+670,Software & Web Development, Backend Development           ,Express
+671,Software & Web Development, Backend Development           ,Firebase
+672,Software & Web Development, Backend Development           ,NodeJS
+673,Software & Web Development, Backend Development           ,Ruby On Rails
+674,Software & Web Development, Blockchain & Web3             ,Ethereum
+675,Software & Web Development, Blockchain & Web3             ,SmartContract
+676,Software & Web Development, Blockchain & Web3             ,Solidity
+677,Software & Web Development, Blockchain & Web3             ,Web3.js
+678,Software & Web Development, Build Tools                   ,Apache Ant
+679,Software & Web Development, Build Tools                   ,Apache Maven
+680,Software & Web Development, Build Tools                   ,Grunt
+681,Software & Web Development, Build Tools                   ,Javascript Build Tools
+682,Software & Web Development, CMS & ECM                     ,Adobe Experience Manager (AEM) 6.3
+683,Software & Web Development, CMS & ECM                     ,AEM Admin
+684,Software & Web Development, CMS & ECM                     ,AEM Back-End Development
+685,Software & Web Development, CMS & ECM                     ,AEM Developer
+686,Software & Web Development, CMS & ECM                     ,Drupal
+687,Software & Web Development, CMS & ECM                     ,OpenText ECM
+688,Software & Web Development, CMS & ECM                     ,Wordpress
+689,Software & Web Development, Computer Science Fundamentals ,Data Structure
+690,Software & Web Development, Computer Science Fundamentals ,Data Structures and Algorithms
+691,Software & Web Development, Data Engineering              ,Apache Nifi
+692,Software & Web Development, Data Formats                  ,XML
+693,Software & Web Development, Development Tools             ,Doxygen
+694,Software & Web Development, Development Tools             ,Eclipse IDE
+695,Software & Web Development, Development Tools             ,IntelliJ IDEA
+696,Software & Web Development, E-Commerce Platforms          ,Shopify
+697,Software & Web Development, Embedded Systems              ,Embedded Audio Processing
+698,Software & Web Development, Embedded Systems              ,Embedded C
+699,Software & Web Development, Embedded Systems              ,Embedded Software Design
+700,Software & Web Development, Embedded Systems              ,Real-time Operating Systems (RTOS)
+701,Software & Web Development, Enterprise Platforms          ,Google Classroom
+702,Software & Web Development, Enterprise Platforms          ,Microsoft Share Point
+703,Software & Web Development, Enterprise Platforms          ,Odoo Development
+704,Software & Web Development, Frontend Development          ,Ajax
+705,Software & Web Development, Frontend Development          ,CSS
+706,Software & Web Development, Frontend Development          ,ES6 (ECMAScript)
+707,Software & Web Development, Frontend Development          ,HTML
+708,Software & Web Development, Frontend Development          ,HTML5
+709,Software & Web Development, Frontend Development          ,Server-side rendering (SSR)
+710,Software & Web Development, Frontend Development          ,WebGL
+711,Software & Web Development, Frontend Frameworks           ,Angular 13
+712,Software & Web Development, Frontend Frameworks           ,Angular 15
+713,Software & Web Development, Frontend Frameworks           ,Angular 16
+714,Software & Web Development, Frontend Frameworks           ,Angular 17
+715,Software & Web Development, Frontend Frameworks           ,Angular 18
+716,Software & Web Development, Frontend Frameworks           ,Angular 7
+717,Software & Web Development, Frontend Frameworks           ,Angular2
+718,Software & Web Development, Frontend Frameworks           ,AngularJS
+719,Software & Web Development, Frontend Frameworks           ,Backbone.js
+720,Software & Web Development, Frontend Frameworks           ,Bootstrap
+721,Software & Web Development, Frontend Frameworks           ,D3.js (Data-Driven Documents)
+722,Software & Web Development, Frontend Frameworks           ,Ember.js
+723,Software & Web Development, Frontend Frameworks           ,JQuery
+724,Software & Web Development, Frontend Frameworks           ,Material UI (MUI)
+725,Software & Web Development, Frontend Frameworks           ,Next.js
+726,Software & Web Development, Frontend Frameworks           ,ReactJS
+727,Software & Web Development, Frontend Frameworks           ,Redux
+728,Software & Web Development, Frontend Frameworks           ,Tailwind CSS
+729,Software & Web Development, Frontend Frameworks           ,Three.js
+730,Software & Web Development, Frontend Frameworks           ,Vue 3.0
+731,Software & Web Development, Frontend Frameworks           ,Vue.js
+732,Software & Web Development, Game Development              ,C++ for Game Development
+733,Software & Web Development, Game Development              ,Game Design Principles
+734,Software & Web Development, Game Development              ,jMonkeyEngine
+735,Software & Web Development, Game Development              ,Python for Game Development
+736,Software & Web Development, Game Development              ,Unity 3D
+737,Software & Web Development, Game Development              ,Unreal Engine 4
+738,Software & Web Development, Integration Technologies      ,Apache Camel
+739,Software & Web Development, Integration Technologies      ,Integration Patterns
+740,Software & Web Development, iOS Development               ,iOS Core Animation
+741,Software & Web Development, iOS Development               ,iOS Core Data
+742,Software & Web Development, iOS Development               ,iOS Core Location
+743,Software & Web Development, IoT Platforms                 ,ThingWorx
+744,Software & Web Development, Java Ecosystem                ,Advanced Java
+745,Software & Web Development, Java Ecosystem                ,Core Java
+746,Software & Web Development, Java Ecosystem                ,Drools
+747,Software & Web Development, Java Ecosystem                ,Hibernate
+748,Software & Web Development, Java Ecosystem                ,Java 11
+749,Software & Web Development, Java Ecosystem                ,Java 17
+750,Software & Web Development, Java Ecosystem                ,Java 21
+751,Software & Web Development, Java Ecosystem                ,Java 8
+752,Software & Web Development, Java Ecosystem                ,Java Classes and Objects
+753,Software & Web Development, Java Ecosystem                ,Java Collections Framework
+754,Software & Web Development, Java Ecosystem                ,Java Database Connectivity (JDBC)
+755,Software & Web Development, Java Ecosystem                ,Java Design Patterns
+756,Software & Web Development, Java Ecosystem                ,Java EE
+757,Software & Web Development, Java Ecosystem                ,Java Exception Handling
+758,Software & Web Development, Java Ecosystem                ,Java Garbage Collection
+759,Software & Web Development, Java Ecosystem                ,Java Generics
+760,Software & Web Development, Java Ecosystem                ,Java Interface
+761,Software & Web Development, Java Ecosystem                ,Java Multithreading
+762,Software & Web Development, Java Ecosystem                ,Java Networking
+763,Software & Web Development, Java Ecosystem                ,Java OOPS
+764,Software & Web Development, Java Ecosystem                ,Java Persistence API
+765,Software & Web Development, Java Ecosystem                ,Java Web Component
+766,Software & Web Development, Java Ecosystem                ,Java Web Services
+767,Software & Web Development, Java Ecosystem                ,JSP
+768,Software & Web Development, Java Ecosystem                ,Oracle ADF
+769,Software & Web Development, Java Ecosystem                ,RxJava 2.0
+770,Software & Web Development, Java Ecosystem                ,Servlets
+771,Software & Web Development, Java Ecosystem                ,Spring
+772,Software & Web Development, Java Ecosystem                ,Spring 4.0
+773,Software & Web Development, Java Ecosystem                ,Spring Boot
+774,Software & Web Development, Java Ecosystem                ,Spring Data
+775,Software & Web Development, Java Ecosystem                ,Spring MVC
+776,Software & Web Development, Java Ecosystem                ,Struts
+777,Software & Web Development, Mobile Development            ,Android
+778,Software & Web Development, Mobile Development            ,Apache Cordova
+779,Software & Web Development, Mobile Development            ,Google Flutter
+780,Software & Web Development, Mobile Development            ,Ionic
+781,Software & Web Development, Mobile Development            ,iOS Development
+782,Software & Web Development, Mobile Development            ,React Native
+783,Software & Web Development, Mobile Development            ,Xamarin
+784,Software & Web Development, PHP Ecosystem                 ,Cake PHP
+785,Software & Web Development, PHP Ecosystem                 ,Codeignitor
+786,Software & Web Development, PHP Ecosystem                 ,Doctrine ORM
+787,Software & Web Development, PHP Ecosystem                 ,Joomla
+788,Software & Web Development, PHP Ecosystem                 ,Laravel
+789,Software & Web Development, PHP Ecosystem                 ,Magento
+790,Software & Web Development, PHP Ecosystem                 ,Magento 2
+791,Software & Web Development, PHP Ecosystem                 ,Symfony
+792,Software & Web Development, PHP Ecosystem                 ,Yii
+793,Software & Web Development, PHP Ecosystem                 ,Zend
+794,Software & Web Development, Programming Languages         ,Assembly language
+795,Software & Web Development, Programming Languages         ,C
+796,Software & Web Development, Programming Languages         ,C++
+797,Software & Web Development, Programming Languages         ,C++ 11
+798,Software & Web Development, Programming Languages         ,Dart
+799,Software & Web Development, Programming Languages         ,Delphi
+800,Software & Web Development, Programming Languages         ,Go
+801,Software & Web Development, Programming Languages         ,Groovy
+802,Software & Web Development, Programming Languages         ,Java
+803,Software & Web Development, Programming Languages         ,JavaScript
+804,Software & Web Development, Programming Languages         ,Kotlin
+805,Software & Web Development, Programming Languages         ,lua
+806,Software & Web Development, Programming Languages         ,Micro Focus COBOL
+807,Software & Web Development, Programming Languages         ,Objective C
+808,Software & Web Development, Programming Languages         ,Perl
+809,Software & Web Development, Programming Languages         ,PHP
+810,Software & Web Development, Programming Languages         ,Python
+811,Software & Web Development, Programming Languages         ,Ruby
+812,Software & Web Development, Programming Languages         ,Rust
+813,Software & Web Development, Programming Languages         ,Scala
+814,Software & Web Development, Programming Languages         ,Swift
+815,Software & Web Development, Programming Languages         ,Typescript
+816,Software & Web Development, Python Ecosystem              ,Django
+817,Software & Web Development, Python Ecosystem              ,Django REST Framework
+818,Software & Web Development, Python Ecosystem              ,Flask
+819,Software & Web Development, Python Ecosystem              ,Numpy
+820,Software & Web Development, Python Ecosystem              ,Pandas
+821,Software & Web Development, Python Ecosystem              ,Pyomo
+822,Software & Web Development, Python Ecosystem              ,Pyspark
+823,Software & Web Development, Python Ecosystem              ,Python Data Visualization
+824,Software & Web Development, Python Ecosystem              ,Python Package Index (PyPI)
+825,Software & Web Development, Python Ecosystem              ,Python scripting
+826,Software & Web Development, Software Design Principles    ,Design patterns and SOLID principles
+827,Software & Web Development, Software Design Principles    ,Low-Level Design (LLD)
+828,Software & Web Development, Software Design Principles    ,Object-Oriented Analysis and Design (OOAD)
+829,Software & Web Development, Software Design Principles    ,OOP
+830,Software & Web Development, Software Engineering          ,SDLC (Software development lifecycle)
+831,Software & Web Development, Testing Tools                 ,Nock
+832,Software & Web Development, Testing Tools                 ,pytest
+833,Software & Web Development, UI/UX Design                  ,UI Design
+834,Software & Web Development, UI/UX Design                  ,UX Fundamentals
+835,Software & Web Development, Web Development               ,Progressive Web Apps (PWA)
+836,Software & Web Development, Web Development Frameworks    ,Google Web Toolkit
+837,Software & Web Development, Web Development Platforms     ,Adobe ColdFusion
+838,Software & Web Development, Web Servers                   ,Apache
+839,Software & Web Development, Web Servers                   ,Apache Tomcat Admin
+840,Software & Web Development, Web Servers                   ,Nginx
+842,Software QA & Testing,Automation Testing,Appium
+843,Software QA & Testing,Automation Testing,Automation Testing
+855,Software QA & Testing,Automation Testing,Selenium
+856,Software QA & Testing,Automation Testing,Selenium with C#
+857,Software QA & Testing,Automation Testing,Selenium with Java
+858,Software QA & Testing,Automation Testing,Selenium with Python
+863,Software QA & Testing,Automation Testing,TestComplete
+865,Software QA & Testing,Automation Testing,Unified Functional Testing - QTP
+845,Software QA & Testing,Embedded Testing,BSP Image Testing
+847,Software QA & Testing,Embedded Testing,Embedded Testing
+849,Software QA & Testing,Hardware Testing,Hardware Device Testing
+851,Software QA & Testing,Mobile Testing,Mobile Application Testing
+853,Software QA & Testing,Performance Testing,Performance Testing
+852,Software QA & Testing,Security Testing,Penetration Testing
+854,Software QA & Testing,Security Testing,Security Testing
+841,Software QA & Testing,Software Testing,API Testing
+844,Software QA & Testing,Software Testing,Black Box Testing
+846,Software QA & Testing,Software Testing,Development Testing (DevTest)
+848,Software QA & Testing,Software Testing,End-User Testing
+850,Software QA & Testing,Software Testing,Manual Testing
+859,Software QA & Testing,Software Testing,Smoke Testing
+860,Software QA & Testing,Software Testing,Software Testing
+864,Software QA & Testing,Software Testing,Test-Driven Development (TDD)
+866,Software QA & Testing,Software Testing,White Box Testing
+861,Software QA & Testing,Test Management,Test Case Design
+862,Software QA & Testing,Test Management,Test Planning
+867,UI/UX & Graphic Design,3D Design & Animation,3ds Max
+868,UI/UX & Graphic Design,3D Design & Animation,Autodesk Maya
+869,UI/UX & Graphic Design,3D Design & Animation,Blender
+870,UI/UX & Graphic Design,3D Design & Animation,Cinema 4D
+871,UI/UX & Graphic Design,3D Rendering,Autodesk Arnold
+872,UI/UX & Graphic Design,3D Rendering,Enscape
+873,UI/UX & Graphic Design,3D Rendering,Pixar RenderMan
+874,UI/UX & Graphic Design,CAD & 3D Design,AutoCAD for Interior Design
+875,UI/UX & Graphic Design,CAD & 3D Design,SketchUp
+876,UI/UX & Graphic Design,Design Fundamentals,Colour Theory and Visual Communication
+877,UI/UX & Graphic Design,Design Fundamentals,Typography
+878,UI/UX & Graphic Design,Graphic Design,Adobe Illustrator
+879,UI/UX & Graphic Design,Graphic Design,Adobe Photoshop
+880,UI/UX & Graphic Design,Graphic Design,Canva
+881,UI/UX & Graphic Design,Graphic Design,GIMP
+882,UI/UX & Graphic Design,Graphic Design,Infographic Design
+883,UI/UX & Graphic Design,UI/UX Design,Web and App design concepts
+884,UI/UX & Graphic Design,UI/UX Design Tools,Adobe XD
+885,UI/UX & Graphic Design,UI/UX Design Tools,Figma
+886,UI/UX & Graphic Design,UI/UX Design Tools,Sketch
+887,UI/UX & Graphic Design,UX Design,User Centered Analysis
+888,UI/UX & Graphic Design,UX Design,UX Design Principles
+889,UI/UX & Graphic Design,UX Design,UX Research
+890,UI/UX & Graphic Design,Video & Motion Design,Adobe After Effects
+891,UI/UX & Graphic Design,Video & Motion Design,Adobe Premiere Pro
+892,UI/UX & Graphic Design,Video & Motion Design,VEED.IO
+893,UI/UX & Graphic Design,Web Design Tools,Adobe Dream Weaver
+894,UI/UX & Graphic Design,Web Design Tools,Adobe Flash

@@ -1,0 +1,38 @@
+index,source,source_primary_key,category,difficulty,question_text,correct_option,option A,option B,option C,option D,image 1,image 2,instruction_text,answer_explanation
+1,,,,HARD,If (2x-y)=4 then (6x-3y) =?,B,15,12,18,10,,,,"The given equation (2x-y)=4 can be rewritten as 2x-y=4. We need to find the value of (6x-3y). By multiplying both sides of the equation 2x-y=4 by 3, we get 6x-3y=12. Therefore, the value of (6x-3y) is 12."
+2,,,,MEDIUM,A company decides to provide free health insurance to all its employees to improve overall workforce productivity.Which of the following are valid assumptions or conclusions based on the statement?,"A, B",Healthy employees are generally more productive,The company has the financial resources to afford the insurance premiums,Workforce productivity was low before this decision,Free health insurance is the only way to increase employee productivity,,,(Select all that apply),"The company assumes health impacts productivity (A is true) and that they can fund it (B is true). It does not mean productivity was definitively ""low"" before, just that they want to improve it (C is false). It is not stated as the only way to do so (D is false)."
+3,xobin,157077,python,MEDIUM,"<p>You are building a data pipeline using Airflow and need to schedule tasks for daily execution. You have the following code in your DAG definition. What will be the result of running this code?</p>
+<pre>from airflow import DAG
+from airflow.operators.dummy_operator import DummyOperator
+from airflow.operators.python_operator import PythonOperator
+from datetime import datetime, timedelta
+
+def extract_data():
+    print(""Extracting data..."")
+
+def process_data():
+    print(""Processing data..."")
+
+default_args = {
+    'owner': 'airflow',
+    'start_date': datetime(2024, 12, 9),
+    'retries': 3,
+    'retry_delay': timedelta(minutes=5),
+}
+
+dag = DAG(
+    'daily_data_pipeline',
+    default_args=default_args,
+    description='A daily data pipeline',
+    schedule_interval='@daily',
+)
+
+start = DummyOperator(task_id='start', dag=dag)
+extract = PythonOperator(task_id='extract_data', python_callable=extract_data, dag=dag)
+process = PythonOperator(task_id='process_data', python_callable=process_data, dag=dag)
+end = DummyOperator(task_id='end', dag=dag)
+
+start &gt;&gt; extract &gt;&gt; process &gt;&gt; end
+</pre>",A,"<p>The DAG will execute the tasks every day at midnight, retrying each task up to 3 times in case of failure.</p>",<p>The DAG will execute every day at 5:00 PM due to the <code>retry_delay</code> setting.</p>,<p>The pipeline will not run because <code>@daily</code> is not a valid schedule interval in Airflow.</p>,<p>The tasks will run in parallel as there is no task dependency defined between them.</p>,,,,
+4,xobin,131929,python,EASY,What is the purpose of the NonNegativeIntegers domain in Pyomo?,C,To restrict variable values to positive integers,To restrict variable values to integers,To restrict variable values to non-negative integers,To restrict variable values to non-negative real numbers,,,,
+5,xobin,131928,python,EASY,Which command is used to add a parametric variable p to a Pyomo model with a default value of 5?,B,<strong><code>model.p = Param(default=5)</code></strong>,<strong><code>model.p = Param(initialize=5)</code></strong>,<strong><code>model.p = Parameter(value=5)</code></strong>,<strong><code>model.p = Param(value=5)</code></strong>,,,,
